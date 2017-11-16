@@ -1,0 +1,1 @@
+Get the file from: https://github.com/fchollet/keras/blob/master/examples/imdb_cnn.py
