@@ -23,5 +23,5 @@
 #SBATCH --time=168:00:00
 
  
-
+module load singularity/2.4
 /path/to/keras python /path/to/train.py path/to/data.txt
