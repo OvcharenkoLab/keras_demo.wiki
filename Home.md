@@ -8,7 +8,7 @@ Welcome to the keras_demo wiki!!!
 
     `module load singularity/2.4`
 
-    `singularity pull shub://OvcharenkoLab/Singularity`
+    `singularity pull shub://edraizen/Singularity`
 
 3) Run image on biowulf:
 
